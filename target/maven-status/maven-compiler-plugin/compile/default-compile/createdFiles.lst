@@ -1,0 +1,6 @@
+com\veterinaria\api\repositorio\ServicioRepositorio.class
+com\veterinaria\api\modelo\Servicio.class
+com\veterinaria\api\servicio\ServicioServicio.class
+com\veterinaria\api\controlador\ServicioControlador.class
+com\veterinaria\api\AplicacionVeterinaria.class
+com\veterinaria\api\configuracion\CargaDatos.class
